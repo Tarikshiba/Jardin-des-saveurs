@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — Master Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header class="staff-header">
+        <h1>📊 Master Hub</h1>
+        <div class="staff-counter">
+            <span class="counter-dot gold"></span>
+            <span>Jardin des Saveurs Analytics</span>
+        </div>
+        <button class="staff-logout" id="btn-logout">Déconnexion</button>
+    </header>
+    <section class="master-kpis">
+        <div class="kpi-card"><div class="kpi-value" id="kpi-ca">0 XAF</div><div class="kpi-label">CA Total</div></div>
+        <div class="kpi-card"><div class="kpi-value" id="kpi-commandes">0</div><div class="kpi-label">Commandes</div></div>
+        <div class="kpi-card"><div class="kpi-value" id="kpi-panier">0 XAF</div><div class="kpi-label">Panier Moyen</div></div>
+        <div class="kpi-card"><div class="kpi-value" id="kpi-temps">0 min</div><div class="kpi-label">Temps Moyen Prep</div></div>
+    </section>
+    <section class="master-charts">
+        <div class="chart-card"><h3>Chiffre d'affaires par jour</h3><canvas id="chart-bar"></canvas></div>
+        <div class="chart-card"><h3>Répartition par catégorie</h3><canvas id="chart-donut"></canvas></div>
+        <div class="chart-card"><h3>Temps de préparation (heures)</h3><canvas id="chart-line"></canvas></div>
+    </section>
+    <script src="../js/core.js"></script>
+    <script src="../js/staff.js"></script>
+    <script>Staff.initMaster();</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — Suivi commande</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">Jardin des Saveurs</a>
+    </header>
+
+    <!-- Tracking content -->
+    <div class="tracking-page" id="trackingContent">
+        <h2 class="tracking-id" id="trackingId"></h2>
+        <div class="tracking-timeline" id="trackingTimeline"></div>
+        <div class="qr-section" id="trackingQr" style="display:none;"></div>
+        <div style="text-align:center;margin-top:1.5rem;">
+            <button class="btn-primary" id="trackingReceiptBtn" style="display:none;">📄 Télécharger le reçu</button>
+        </div>
+    </div>
+
+    <!-- Bon appétit -->
+    <div class="bon-appetit" id="bonAppetit">
+        <div class="bon-appetit-icon">🌱</div>
+        <h2>Bon appétit !</h2>
+        <p>Total : <span id="bonAppetitTotal"></span></p>
+        <button class="btn-primary" id="btnRetourMenu">Retour au menu</button>
+    </div>
+
+    <!-- No order -->
+    <div class="empty-state" id="trackingEmpty" style="display:none;">
+        <div class="empty-state-icon">🔍</div>
+        <p>Aucune commande en cours</p>
+        <a href="index.html" class="btn-primary">Commander</a>
+    </div>
+
+    <script src="../js/core.js"></script>
+    <script src="../js/client.js"></script>
+    <script>Client.initTracking();</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jardin des Saveurs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="landing-page">
+  <div class="landing-container">
+    <div class="landing-glow"></div>
+    <div class="landing-content">
+      <div class="landing-logo">
+        <span class="landing-leaf">&#127807;</span>
+      </div>
+      <h1 class="landing-title">Jardin des Saveurs</h1>
+      <p class="landing-tagline">La fra&icirc;cheur au naturel</p>
+      <a href="client/index.html" class="landing-cta" id="ctaMenu">Voir le menu</a>
+    </div>
+  </div>
+
+  <script>
+    // Auto-set ville et devise (Brazzaville uniquement)
+    localStorage.setItem('ville', 'brazza');
+    localStorage.setItem('devise', 'XAF');
+
+    document.getElementById('ctaMenu').addEventListener('click', function(e) {
+      e.preventDefault();
+      document.body.style.opacity = '0';
+      setTimeout(function() { window.location.href = 'client/index.html'; }, 300);
+    });
+  </script>
+</body>
+</html>

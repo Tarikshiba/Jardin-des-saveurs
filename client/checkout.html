@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — Commande</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a href="index.html" class="topbar-brand">Jardin des Saveurs</a>
+    </header>
+
+    <div class="checkout-page">
+        <div class="checkout-steps">
+            <div class="checkout-step active">1</div>
+            <div class="checkout-step">2</div>
+            <div class="checkout-step">3</div>
+        </div>
+
+        <!-- Step 1: Panier -->
+        <section class="checkout-section" id="stepPanier">
+            <h2 class="checkout-title">Votre panier</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total-row" id="cartTotal"></div>
+            <div class="step-actions">
+                <a href="index.html" class="btn-ghost">← Menu</a>
+                <button class="btn-primary" id="btnNextStep1" disabled>Continuer</button>
+            </div>
+        </section>
+
+        <!-- Step 2: Coordonnées -->
+        <section class="checkout-section" id="stepCoordonnees" hidden>
+            <h2 class="checkout-title">Vos coordonnées</h2>
+            <div class="mode-selector">
+                <button class="mode-option active" data-mode="livraison">🛵 Livraison</button>
+                <button class="mode-option" data-mode="surplace">🍽️ Sur place</button>
+            </div>
+            <div class="form-group">
+                <label>Prénom *</label>
+                <input class="form-input" type="text" id="inputPrenom" placeholder="Votre prénom" required>
+            </div>
+            <div class="form-group">
+                <label>Téléphone *</label>
+                <input class="form-input" type="tel" id="inputTel" placeholder="06 XXX XX XX" required>
+            </div>
+            <div class="form-group" id="fieldAdresse">
+                <label>Adresse de livraison *</label>
+                <input class="form-input" type="text" id="inputAdresse" placeholder="Quartier, rue, repère...">
+            </div>
+            <div class="form-group" id="fieldTable" style="display:none;">
+                <label>Numéro de table (optionnel)</label>
+                <input class="form-input" type="text" id="inputTable" placeholder="Ex: 5">
+            </div>
+            <div class="step-actions">
+                <button class="btn-ghost" id="btnBackStep2">← Retour</button>
+                <button class="btn-primary" id="btnNextStep2">Continuer</button>
+            </div>
+        </section>
+
+        <!-- Step 3: Paiement -->
+        <section class="checkout-section" id="stepPaiement" hidden>
+            <h2 class="checkout-title">Paiement</h2>
+            <div class="payment-options">
+                <div class="payment-opt" data-paiement="momo" data-operateur="MTN Money">
+                    <span>📱</span> MTN Money
+                </div>
+                <div class="payment-opt" data-paiement="momo" data-operateur="Airtel Money">
+                    <span>📱</span> Airtel Money
+                </div>
+                <div class="payment-opt" data-paiement="comptoir">
+                    <span>💵</span> Payer au comptoir
+                </div>
+            </div>
+            <div class="step-actions">
+                <button class="btn-ghost" id="btnBackStep3">← Retour</button>
+                <button class="btn-primary" id="btnFinaliser" disabled>Finaliser</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Confirm Modal -->
+    <div class="modal-overlay" id="confirmOverlay">
+        <div class="modal-content">
+            <h3 class="modal-title">Confirmer la commande ?</h3>
+            <div class="modal-actions">
+                <button class="modal-close" id="confirmCancel">Annuler</button>
+                <button class="btn-primary" id="confirmOk">Confirmer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/core.js"></script>
+    <script src="../js/client.js"></script>
+    <script>Client.initCheckout();</script>
+</body>
+</html>

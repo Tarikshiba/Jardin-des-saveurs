@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — Staff Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="login-page">
+    <div class="login-box">
+        <h1>🌱 Jardin des Saveurs<br><small style="font-size:.7em;color:var(--text-muted);font-family:var(--font-body);">Espace Staff</small></h1>
+        <form id="login-form">
+            <div class="form-group">
+                <label class="form-label" for="login-user">Identifiant</label>
+                <input class="form-input" type="text" id="login-user" placeholder="Identifiant" autocomplete="username" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="login-pass">Mot de passe</label>
+                <input class="form-input" type="password" id="login-pass" placeholder="Mot de passe" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="login-btn">Se connecter</button>
+            <p class="login-error" id="login-error"></p>
+        </form>
+        <div class="login-hint">
+            <strong>Demo :</strong><br>
+            Staff : <code>staff</code> / <code>kitchen2024</code><br>
+            Master : <code>master</code> / <code>boss2024</code>
+        </div>
+    </div>
+    <script src="../js/core.js"></script>
+    <script src="../js/staff.js"></script>
+    <script>Staff.initLogin();</script>
+</body>
+</html>

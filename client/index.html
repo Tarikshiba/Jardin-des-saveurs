@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Topbar -->
+    <header class="topbar">
+        <a href="../index.html" class="topbar-brand">Jardin des Saveurs</a>
+        <button class="topbar-cart" id="topbarCart">
+            🛒 <span class="cart-badge" id="topbarBadge" style="display:none;"></span>
+        </button>
+    </header>
+
+    <!-- Category Tabs -->
+    <nav class="category-tabs" id="catTabs"></nav>
+
+    <!-- Menu Grid -->
+    <section class="menu-section">
+        <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- Cart Bar (Footer) -->
+    <div class="cart-footer" id="cartBar">
+        <div class="cart-footer-info">
+            <span class="cart-footer-count" id="cartBarCount">0 article</span>
+            <span class="cart-footer-total" id="cartBarTotal">0 XAF</span>
+        </div>
+        <button class="btn-primary" id="cartBarBtn">Finaliser</button>
+    </div>
+
+    <!-- Combo Modal -->
+    <div class="modal-overlay" id="comboModal">
+        <div class="modal-content">
+            <h3 class="modal-title" id="comboItemName">Article</h3>
+            <div class="modal-choice">
+                <button class="modal-choice-btn" id="choiceAlone">
+                    Plat seul — <span id="comboPriceAlone">0 XAF</span>
+                </button>
+                <button class="modal-choice-btn highlighted" id="choiceCombo">
+                    Formule Combo — <span id="comboPriceCombo">0 XAF</span>
+                </button>
+            </div>
+            <div id="comboSubSection" style="display:none;">
+                <div class="combo-options visible">
+                    <div>
+                        <label>Accompagnement</label>
+                        <div id="comboAccompOptions" class="modal-options-grid"></div>
+                    </div>
+                    <div>
+                        <label>Boisson</label>
+                        <div id="comboBoissonOptions" class="modal-options-grid"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button class="modal-close" id="comboCancelBtn">Annuler</button>
+                <button class="btn-primary" id="comboConfirmBtn" disabled>Ajouter au panier</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/core.js"></script>
+    <script src="../js/client.js"></script>
+    <script>
+        Client.initMenu();
+    </script>
+</body>
+</html>

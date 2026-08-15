@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — KDS Cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="staff-header">
+        <h1>🌱 KDS Cuisine</h1>
+        <div class="staff-counter">
+            <span class="counter-dot"></span>
+            <span id="kds-counter">0 en cours</span>
+        </div>
+        <div>
+            <a href="dispatch.html" class="staff-logout" style="margin-right:.5rem;">Dispatch →</a>
+            <button class="staff-logout" id="btn-logout">Déconnexion</button>
+        </div>
+    </header>
+    <main class="kds-grid" id="kds-grid">
+        <div class="empty-state"><div class="empty-state-icon">👨‍🍳</div><p>Aucune commande en attente</p></div>
+    </main>
+    <section class="ruptures-section">
+        <h3>Gestion des stocks</h3>
+        <div class="ruptures-grid" id="ruptures-grid"></div>
+    </section>
+    <script src="../js/core.js"></script>
+    <script src="../js/client.js"></script>
+    <script src="../js/staff.js"></script>
+    <script>Staff.initKDS();</script>
+</body>
+</html>

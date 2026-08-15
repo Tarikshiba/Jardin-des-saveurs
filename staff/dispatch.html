@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin des Saveurs — Dispatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="staff-header">
+        <h1>📦 Dispatch</h1>
+        <div class="staff-counter">
+            <span class="counter-dot gold"></span>
+            <span id="dispatch-counter">0 prête</span>
+        </div>
+        <div>
+            <a href="kds.html" class="staff-logout" style="margin-right:.5rem;">← KDS</a>
+            <button class="staff-logout" id="btn-logout">Déconnexion</button>
+        </div>
+    </header>
+    <main class="dispatch-grid" id="dispatch-grid">
+        <div class="empty-state"><div class="empty-state-icon">📦</div><p>Aucune commande à expédier</p></div>
+    </main>
+    <script src="../js/core.js"></script>
+    <script src="../js/staff.js"></script>
+    <script>Staff.initDispatch();</script>
+</body>
+</html>
