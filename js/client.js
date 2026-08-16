@@ -587,6 +587,7 @@
 
   /* ---------- Init ---------- */
   window.Client = {
+    CATALOGUE: catalogue,
     initMenu: initMenu,
     initCheckout: initCheckout,
     initTracking: initTracking
